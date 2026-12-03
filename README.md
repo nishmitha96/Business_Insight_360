@@ -1,4 +1,5 @@
 **Business Insights 360: AtliQ Hardware Power BI Report**
+
 A multi-page Power BI report that gives AtliQ Hardware, a fictional computer-hardware company, one place to track finance, sales, marketing, supply chain and executive-level performance.
 I built this as a hands-on project while following the Codebasics Power BI course. It simulates a real analytics engagement, from the kick-off questions to a published report.
 
@@ -18,6 +19,7 @@ How accurate is the sales forecast, and where is there a risk of stock-outs or e
 What does the full P&L look like for any customer, market or time period?
 
 **Report pages**
+
 Home	          :     Landing page with navigation to every view
 
 Info	          :     User guide for the report
@@ -34,7 +36,7 @@ Executive	      :     Top-level view of revenue by division and channel, trends 
 
 Support         :    	Contact route for issues
 
-![Overall Report](./insight360_dashboard.gif)
+![Business Insights 360](./insight360_dashboard.gif)
 
 **Tools used**
 
@@ -64,6 +66,7 @@ Cost and price tables: gross price, manufacturing cost, freight cost, pre-invoic
 **Data model**
 
 Dimension tables connect to the fact and cost tables through a layered relational model, following Power BI modelling best practices to keep the report fast and the measures simple. 
+
 ![Data Model](Data_model.png)
 
 
