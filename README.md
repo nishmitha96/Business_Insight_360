@@ -34,7 +34,7 @@ Executive	      :     Top-level view of revenue by division and channel, trends 
 
 Support         :    	Contact route for issues
 
-[Overall report](insight360_dashboard.gif)
+![Overall Report](./insight360_dashboard.gif)
 
 **Tools used**
 
@@ -64,7 +64,7 @@ Cost and price tables: gross price, manufacturing cost, freight cost, pre-invoic
 **Data model**
 
 Dimension tables connect to the fact and cost tables through a layered relational model, following Power BI modelling best practices to keep the report fast and the measures simple. 
-[Data Model](Data_model.png)
+![Data Model](Data_model.png)
 
 
 **Key business logic**
